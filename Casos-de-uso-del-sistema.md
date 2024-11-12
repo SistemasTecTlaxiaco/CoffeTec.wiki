@@ -1,8 +1,9 @@
-| **Objetivos asociados**        | OBJ–02 Gestionar a los clientes                                                                       |
+| **RF–01**                      | **Alta de cliente**                                                                                                    |
 |---------------------------------|------------------------------------------------------------------------------------------------------|
+| **Objetivos asociados**        | OBJ–02 Gestionar a los clientes                                                                       |
 | **Requisitos asociados**       | RI–02 Información sobre los clientes                                                                  |
+| **Descripción**                | Este requisito cubre el proceso de alta de un nuevo cliente en el sistema, recopilando y validando sus datos personales. |
 | **Precondición**               | El solicitante no está registrado en el sistema de la cafetería y cuenta con la información solicitada disponible. |
-| **RF–01 Alta de cliente**      |                                                                                                      |
 
 | **Secuencia normal**           | **Paso** | **Acción**                                                                                             |
 |---------------------------------|----------|-------------------------------------------------------------------------------------------------------|
