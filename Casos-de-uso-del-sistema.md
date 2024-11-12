@@ -27,7 +27,7 @@
 | **Estabilidad**      | Alta: Proceso estándar de confirmación de pedidos.                           |
 | **Comentarios**      | Es posible que el cliente decida modificar su pedido antes de la confirmación final. |
 
----
+
 | Campo               | Descripción                                                                 |
 |---------------------|-----------------------------------------------------------------------------|
 | **ID y Nombre**      | CU02 - Pagos Descentralizados y Sin Intermediarios                           |
@@ -57,7 +57,7 @@
 | **Estabilidad**      | Alta: La tecnología blockchain asegura la estabilidad de los pagos.         |
 | **Comentarios**      | Es importante garantizar la seguridad de las transacciones a través de la blockchain. |
 
----
+
 | Campo               | Descripción                                                                 |
 |---------------------|-----------------------------------------------------------------------------|
 | **ID y Nombre**      | CU03 - Programa de Recompensas y Puntos de Lealtad                           |
@@ -87,7 +87,6 @@
 | **Estabilidad**      | Alta: Funciona sobre un sistema de recompensas probado.                     |
 | **Comentarios**      | El sistema debe ofrecer promociones adicionales para incentivar el uso de los puntos. |
 
----
 
 | Campo               | Descripción                                                                 |
 |---------------------|-----------------------------------------------------------------------------|
@@ -117,7 +116,7 @@
 | **Estado**           | En desarrollo                                                               |
 | **Estabilidad**      | Alta: Proceso estándar de gestión de inventario implementado.               |
 | **Comentarios**      | El sistema debe proporcionar informes de stock en tiempo real.             |
---------
+
 
 | Campo               | Descripción                                                                 |
 |---------------------|-----------------------------------------------------------------------------|
@@ -148,7 +147,7 @@
 | **Estabilidad**      | Alta: Procesos estándar de actualización de inventarios.                     |
 | **Comentarios**      | El sistema debe verificar la disponibilidad del producto antes de agregarlo. |
 
----
+
 
 | Campo               | Descripción                                                                 |
 |---------------------|-----------------------------------------------------------------------------|
