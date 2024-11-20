@@ -3,4 +3,5 @@ Diagrama de clases de los diferentes usuarios.
 
 
 Diagrama de clases de los Pedidos
-![delay](https://github.com/user-attachments/assets/c52e10d5-2db4-4371-8ec4-dffe1cd014ac)
+![cascajos](https://github.com/user-attachments/assets/835e4879-16bf-424c-84a9-4f1ae5646d8f)
+
