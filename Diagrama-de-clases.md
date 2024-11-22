@@ -1,4 +1,5 @@
 Diagrama de clases de los diferentes usuarios.
+![elperronorteño](https://github.com/user-attachments/assets/4cccfff8-77d5-4108-9957-c96a027795f6)
 
 
 Diagrama de clases de los Pedidos
