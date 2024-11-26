@@ -1,5 +1,5 @@
 **CU01 - Alta de un cliente**
-![Alta de un cliente](https://github.com/user-attachments/assets/4a17c196-e0aa-4a1e-8a24-6051637b8198)
+![Alta de un cliente](https://github.com/user-attachments/assets/d2d0d9f8-c9ba-4118-acbc-aeb82e1a176a)
 
 **CU02 - Baja de un cliente**
 ![Baja de un cliente](https://github.com/user-attachments/assets/a17dce19-110c-406e-8c45-f9d12863470e)
