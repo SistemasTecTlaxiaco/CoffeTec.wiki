@@ -3,6 +3,7 @@ Diagrama de clases de los diferentes usuarios.
 
 
 Diagrama de clases de los Pedidos
-![cascajos](https://github.com/user-attachments/assets/835e4879-16bf-424c-84a9-4f1ae5646d8f)
+![diag](https://github.com/user-attachments/assets/6a0771ad-94ed-448c-b274-7023579d0946)
+
 
 Diagrama de Clases de las Transacciones
