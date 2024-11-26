@@ -13,13 +13,16 @@
 **CU05 - Realizar pedidos y confirmación de pedidos**
 ![Realizar pedidos](https://github.com/user-attachments/assets/f5375fad-2674-450b-878d-f933cc87fb2c)
 
-**CU06 - Programas de recompensas y lealtad**
-![Programas de recompensas y lealtad](https://github.com/user-attachments/assets/7d9dfe74-6cc3-4f93-9aac-4d75670fa7c2)
-
-**CU07 - Gestion de inventario**
+**CU06 - Gestion de inventario**
 ![inventario](https://github.com/user-attachments/assets/9a9801d9-1572-494a-805e-7ec263a8973c)
 
-**CU08-Agregar un producto**
+**CU07 - Realizar una venta**
+![Realizar una venta](https://github.com/user-attachments/assets/3ddecda9-6d61-4018-a08d-0f654e9af35c)
+
+**CU08 - Programas de recompensas y lealtad**
+![Programas de recompensas y lealtad](https://github.com/user-attachments/assets/7d9dfe74-6cc3-4f93-9aac-4d75670fa7c2)
+
+**CU09-Agregar un producto**
 ![agregar producto](https://github.com/user-attachments/assets/fdf4abc0-0f09-4d29-af5a-7dd702615562)
 
 
