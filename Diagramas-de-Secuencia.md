@@ -7,6 +7,9 @@
 **CU03 - Modificación de los datos de un cliente**
 ![modificacion de datos](https://github.com/user-attachments/assets/0923c951-fb39-4a4b-940e-b93f656834c0)
 
+**CU04 - Consulta de un cliente**
+![Consulta de un cliente](https://github.com/user-attachments/assets/39a8b5cb-1767-47eb-8963-c8aa34be441c)
+
 **CU05 - Realizar pedidos y confirmación de pedidos**
 ![Realizar pedidos](https://github.com/user-attachments/assets/f5375fad-2674-450b-878d-f933cc87fb2c)
 
