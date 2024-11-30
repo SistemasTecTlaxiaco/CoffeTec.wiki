@@ -7,6 +7,9 @@
 **CU03 - Modificación de los datos de un cliente**
 ![modificacion de datos1](https://github.com/user-attachments/assets/973c5841-2868-4cf3-8a13-1f6868358a52)
 
+**CU04 - Consulta de un cliente**
+
+
 **CU05 - Realizar pedidos y confirmación de pedidos**
 ![Realizar pedidos](https://github.com/user-attachments/assets/3a975736-2c80-45a1-8b3c-3f5dfed0dc0a)
 
@@ -16,7 +19,10 @@
 **CU07 - Gestion de inventario**
 ![inventario2](https://github.com/user-attachments/assets/d6ac736c-ab62-446c-9441-4371c5ef4528)
 
-**CU08-Agregar un producto**
+**CU08 - Realizar una venta**
+![Realizar una venta](https://github.com/user-attachments/assets/75f33c5f-3bd2-46e3-88e9-82a5d7c81880)
+
+**CU09-Agregar un producto**
 ![agregar producto](https://github.com/user-attachments/assets/fdf4abc0-0f09-4d29-af5a-7dd702615562)
 
 
