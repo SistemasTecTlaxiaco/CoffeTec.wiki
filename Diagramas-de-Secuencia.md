@@ -20,7 +20,7 @@
 ![inventario2](https://github.com/user-attachments/assets/d6ac736c-ab62-446c-9441-4371c5ef4528)
 
 **CU08 - Realizar una venta**
-![Realizar una venta](https://github.com/user-attachments/assets/75f33c5f-3bd2-46e3-88e9-82a5d7c81880)
+![Realizar una venta](https://github.com/user-attachments/assets/3cdce88f-86e7-44ba-ad22-bad5c6a5fab9)
 
 **CU09-Agregar un producto**
 ![agregar producto](https://github.com/user-attachments/assets/fdf4abc0-0f09-4d29-af5a-7dd702615562)
