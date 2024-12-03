@@ -7,3 +7,4 @@ Diagrama de clases de los Pedidos
 
 
 Diagrama de Clases de las Transacciones
+![Diagrama de clases (1)](https://github.com/user-attachments/assets/7d8d2136-8ee7-4bfe-bb98-dfcd2b4c458d)
