@@ -1,4 +1,4 @@
-# 1.1 Propósito
+# 2.1 Propósito
 Proporcionar la arquitectura del sistema Coffee Tec, diseñada para la interacción con wallets y blockchain, permitiendo transacciones seguras y descentralizadas.
 Coffee Tec es una DApp segura, transparente y eficiente con el propósito de facilitar la interacción entre estudiantes y personal de la institución con relación a los servicios de la cafetería.
 * Permite realizar pagos seguros mediante criptomonedas o tokens específicos, eliminando el uso de efectivo y minimizando errores.
@@ -7,7 +7,7 @@ Coffee Tec es una DApp segura, transparente y eficiente con el propósito de fac
 
 
 
-# 1.2 Alcance
+# 2.2 Alcance
 Este documento cubre los elementos clave del sistema, incluyendo diagramas de clases, secuencia, componentes y una interfaz pública centrada en la interacción con blockchain y wallets.
 Se defina las capacidades, limitaciones y los resultados esperados que se ofrecerá a los usuarios y a la comunidad estudiantil, se abarca tanto los aspectos funcionales como los técnicos y operativos de la plataforma.
 
@@ -20,5 +20,5 @@ Resultados esperados:
 * Mayor transparencia: Registro accesible y confiable de transacciones y consumos.
 
 
-# 1.3 Audiencia
+# 2.3 Audiencia
 Dirigido a estudiantes, personal de la institución y personal de la cafetería.
