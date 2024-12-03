@@ -8,7 +8,7 @@
 ![modificacion de datos1](https://github.com/user-attachments/assets/973c5841-2868-4cf3-8a13-1f6868358a52)
 
 **CU04 - Consulta de un cliente**
-
+![Diagrama Consula de un cliente](https://github.com/user-attachments/assets/33103075-db1d-4958-8362-717163980c71)
 
 **CU05 - Realizar pedidos y confirmación de pedidos**
 ![Realizar pedidos](https://github.com/user-attachments/assets/3a975736-2c80-45a1-8b3c-3f5dfed0dc0a)
