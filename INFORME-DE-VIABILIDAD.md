@@ -82,7 +82,8 @@ La viabilidad económica es **alta** para la etapa académica, ya que el proyect
 Se elaboró un mapa mental digital que resume riesgos y soluciones en las tres dimensiones de viabilidad:
 
 
-<img width="1049" height="564" alt="Captura de pantalla 2025-10-02 131951" src="https://github.com/user-attachments/assets/ef031d1b-1d30-437c-8b0b-8abc82cb82f8" />
+<img width="1008" height="578" alt="Captura de pantalla 2025-10-02 145001" src="https://github.com/user-attachments/assets/c964b4f8-e283-4da5-8b16-ae286a4962eb" />
+
 
 
 **Estructura del mapa:**  
